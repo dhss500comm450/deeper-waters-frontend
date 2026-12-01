@@ -17,7 +17,7 @@ registerStory(
     "Hook",
     "Breif",
     "/pages/stories/buzzos/buzzos",
-    ["Music", "Artists", "Local Famous"]
+    ["Music", "Artists", "Local Famous", "Testing", "aookes", "special", "coollinger"]
     // "Cover Image with 16:9 Dimensions - has defualt",
     // "Banner Image with 5:1 Dimensions - has defualt",
     // "Alt Text - has defualt"

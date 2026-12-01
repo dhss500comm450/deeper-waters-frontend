@@ -17,6 +17,7 @@ import './style.css'
 function isFoundInSearch(story, searchTerm, tagFilters) {
   return (story.title.toLowerCase().includes(searchTerm) && isTagIncluded(story.tags, tagFilters))
 }
+// right now the search is inclusive like, not all tag filters have to be met: if one is met, then show
 /** Checks if any of the story tags are included in the tag Filters
  * @param {*} storyTags Tags that are related to a story
  * @param {*} tagFilters Selected tags to check if they are within a story
@@ -35,12 +36,13 @@ function isTagIncluded(storyTags, tagFilters) {
   // alternatively return false if none found
   return false;
 }
+
 import storyList from "../../src/data/stories_info.js"
 
 function App() {
   const [searchQuery, setSearchQuery] = useState('')
   const [filterMenueOpen, toggleFilterMenue] = useState(false)
-  const tagFilters = ["Artists"];
+  const tagFilters = ["Testing", "Archive"];
   
   const lowerCaseSearchQuery = searchQuery.toLowerCase();
   const filteredStoryList = storyList.filter((story) => isFoundInSearch(story, lowerCaseSearchQuery, tagFilters))
