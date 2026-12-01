@@ -183,3 +183,12 @@
   line-height: 1.4;
   margin: 0;
 }
+.story-tag-list {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em 1em;
+}
+.story-tag {
+  color: var(--secondary-light);
+}

@@ -6,16 +6,44 @@ import SiteHeader from '../../src/components/Header.jsx'
 import "/styles/globals.css";
 import './style.css'
 
+/** Checks each for the given story:
+ * - if the title contains the search Term
+ * - if any of the story tags match with the selected tag filters
+ * @param {*} story Story Object to check
+ * @param {*} searchTerm Term in Search Query
+ * @param {*} tagFilters Selected tags from Filter
+ * @returns True if story should be shown based on search
+*/
+function isFoundInSearch(story, searchTerm, tagFilters) {
+  return (story.title.toLowerCase().includes(searchTerm) && isTagIncluded(story.tags, tagFilters))
+}
+/** Checks if any of the story tags are included in the tag Filters
+ * @param {*} storyTags Tags that are related to a story
+ * @param {*} tagFilters Selected tags to check if they are within a story
+ * @returns True if criterion met
+ */
+function isTagIncluded(storyTags, tagFilters) {
+  // case if no tags are selected, should ignore
+  if (tagFilters.length <= 0) return true;
+  // loop through each selected tag filter
+  for (const selectedTag of tagFilters) {
+    // if storyTags includes the selected tag, return true
+    if (storyTags.includes(selectedTag)) {
+      return true;
+    }
+  }
+  // alternatively return false if none found
+  return false;
+}
 import storyList from "../../src/data/stories_info.js"
 
 function App() {
   const [searchQuery, setSearchQuery] = useState('')
   const [filterMenueOpen, toggleFilterMenue] = useState(false)
-
-  const filteredStoryList = storyList.filter((story) =>
-    story.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-    story.breif.toLowerCase().includes(searchQuery.toLowerCase())
-  )
+  const tagFilters = ["Artists"];
+  
+  const lowerCaseSearchQuery = searchQuery.toLowerCase();
+  const filteredStoryList = storyList.filter((story) => isFoundInSearch(story, lowerCaseSearchQuery, tagFilters))
 
   return (
     <>
@@ -97,23 +125,40 @@ function StoryGrid({ stories }) {
   return (
     <div id="story-grid">
       {stories.map((story) => (
-        <article key={story.id} className="story-card">
-          <a href={story.pageRef} className="story-image-link">
-            <img 
-              src={story.image} 
-              alt={story.altText} 
-              className="story-cover-image"
-            />
-          </a>
-          <h2 className="story-title">
-            <a href={story.pageRef}>{story.title}</a>
-          </h2>
-          <p className="story-summary">
-            {story.breif}
-          </p>
-        </article>
+        StoryGridCard(story)
       ))}
     </div>
+  )
+}
+/** Creates the HTML of a 'Card' that contain the stories's clickable image and title, catagory tags,
+ * and short snapshot brief text from given 'story' Object.
+ * @param {*} story A object formated with the same key-value pairs as found in stories_info.js; A story Object
+ * @returns Story Card HTML
+ */
+function StoryGridCard(story) {
+  //
+  return (
+    // Key is important for objects created through a loop, allows node to seperate the elements
+  <article key={story.id} className="story-card">
+    <a href={story.pageRef} className="story-image-link">
+      <img 
+        src={story.image} 
+        alt={story.altText} 
+        className="story-cover-image"
+      />
+    </a>
+    <h2 className="story-title">
+      <a href={story.pageRef}>{story.title}</a>
+    </h2>
+    <div className="story-tag-list">
+      {story.tags.map((catagoryTag) => (
+        <p className="story-tag">{catagoryTag}</p>
+      ))}
+    </div>
+    <p className="story-summary">
+      {story.breif}
+    </p>
+  </article>
   )
 }
 
