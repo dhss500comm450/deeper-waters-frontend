@@ -90,7 +90,7 @@
 
     // Create link hotspots.
     data.linkHotspots.forEach(function(hotspot) {
-      var element = createLinkHotspotElement(hotspot);
+      var element = createLinkHotspotElement(hotspot, data);
       scene.hotspotContainer().createHotspot(element, { yaw: hotspot.yaw, pitch: hotspot.pitch });
     });
 
@@ -182,13 +182,77 @@
     return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;');
   }
 
-  function switchScene(scene) {
+  // Mount Hope: announce stories in the current panorama.
+  var storyNotice = document.createElement('div');
+  storyNotice.className = 'story-nearby';
+  storyNotice.setAttribute('role', 'status');
+  storyNotice.setAttribute('aria-live', 'polite');
+  var storyIcon = document.createElement('img');
+  storyIcon.src = 'img/flowers.png';
+  storyIcon.alt = '';
+  var storyCopy = document.createElement('div');
+  var storyHeading = document.createElement('strong');
+  var storyHint = document.createElement('span');
+  storyCopy.appendChild(storyHeading);
+  storyCopy.appendChild(storyHint);
+  storyNotice.appendChild(storyIcon);
+  storyNotice.appendChild(storyCopy);
+  document.body.appendChild(storyNotice);
+  var storyTimer;
+
+  function updateStoryNotice(scene) {
+    clearTimeout(storyTimer);
+    storyNotice.classList.remove('visible');
+    var count = (scene.data.infoHotspots || []).length;
+    if (!count) return;
+    storyHeading.textContent = count === 1 ? 'Story Nearby' : count + ' Stories Nearby';
+    storyHint.textContent = 'Look for a flower to discover a story.';
+    storyNotice.classList.add('visible');
+    storyTimer = setTimeout(function() {
+      storyNotice.classList.remove('visible');
+    }, 5000);
+  }
+
+  // Mount Hope: face the next path when arriving through a navigation arrow.
+  function angularDistance(a, b) {
+    return Math.abs(Math.atan2(Math.sin(a - b), Math.cos(a - b)));
+  }
+
+  function arrivalView(scene, fromData) {
+    var initial = scene.data.initialViewParameters;
+    if (!fromData || fromData.id === scene.data.id) return initial;
+    var links = scene.data.linkHotspots || [];
+    var back = links.filter(function(link) { return link.target === fromData.id; });
+    var onward = links.filter(function(link) {
+      return link.target !== fromData.id && link.target !== scene.data.id && findSceneById(link.target);
+    });
+    // Without a return arrow, the relative camera orientation is unknown.
+    if (!back.length) return initial;
+    // Prefer the return arrow nearest the horizon if there are duplicates.
+    back.sort(function(a, b) { return Math.abs(a.pitch) - Math.abs(b.pitch); });
+    var heading = back[0].yaw + Math.PI;
+    var best = null;
+    onward.forEach(function(link) {
+      if (!best || angularDistance(link.yaw, heading) < angularDistance(best.yaw, heading)) best = link;
+    });
+    // At a dead end, keep facing away from the arrival path.
+    var yaw = best ? best.yaw : heading;
+    return {
+      yaw: Math.atan2(Math.sin(yaw), Math.cos(yaw)),
+      pitch: best ? Math.max(-0.35, Math.min(0.65, best.pitch)) : 0,
+      fov: initial.fov
+    };
+  }
+
+  function switchScene(scene, fromData) {
+    if (!scene) return;
     stopAutorotate();
-    scene.view.setParameters(scene.data.initialViewParameters);
+    scene.view.setParameters(arrivalView(scene, fromData));
     scene.scene.switchTo();
     startAutorotate();
     updateSceneName(scene);
     updateSceneList(scene);
+    updateStoryNotice(scene);
   }
 
   function updateSceneName(scene) {
@@ -244,7 +308,7 @@
     }
   }
 
-  function createLinkHotspotElement(hotspot) {
+  function createLinkHotspotElement(hotspot, fromData) {
 
     // Create wrapper element to hold icon and tooltip.
     var wrapper = document.createElement('div');
@@ -265,7 +329,7 @@
 
     // Add click event handler.
     wrapper.addEventListener('click', function() {
-      switchScene(findSceneById(hotspot.target));
+      switchScene(findSceneById(hotspot.target), fromData);
     });
 
     // Prevent touch and scroll events from reaching the parent element.
