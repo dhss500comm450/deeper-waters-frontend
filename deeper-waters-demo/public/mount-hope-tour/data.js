@@ -9767,6 +9767,12 @@ var APP_DATA = {
           "pitch": 0.3914017804103995,
           "rotation": 0,
           "target": "191-193"
+        },
+        {
+          "yaw": 0,
+          "pitch": 0.25,
+          "rotation": 0,
+          "target": "195-197"
         }
       ],
       "infoHotspots": []
