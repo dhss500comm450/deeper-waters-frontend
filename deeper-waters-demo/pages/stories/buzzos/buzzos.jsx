@@ -1,11 +1,14 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
+import slides from './slideImages.js'
+
 import '/styles/globals.css'
 import './styles.css'
 
 import SiteHeader from "../../../src/components/Header.jsx";
 import SiteFooter from "../../../src/components/Footer.jsx";
+import ImageCarousel from '/src/components/Carousel.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -19,6 +22,9 @@ createRoot(document.getElementById('root')).render(
           <h1>This is a Title</h1>
           <button id="archiveButton">Archive</button>
         </div>
+
+        <ImageCarousel images={slides}/>
+
         <div className="centered">
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id sunt consectetur voluptatem nostrum veniam, repellendus explicabo et voluptatibus alias cupiditate molestiae rerum, expedita molestias totam odio doloribus perspiciatis facilis vitae!</p>
         </div>
