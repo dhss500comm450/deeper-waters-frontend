@@ -54,7 +54,7 @@ function SiteHeader(){
             <nav className="navbar">
             {/* Clicking the site name returns to the top of the page. */}
                 <a className="brand" href="../../index.html">
-                    DEEPER WATERS
+                    Field Notes: Stories from the Finger Lakes
                 </a>
             {/* These links jump to the Hall of Fame and thank-you sections. */}
                 <div className="nav-links">

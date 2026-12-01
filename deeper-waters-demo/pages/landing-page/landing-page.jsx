@@ -22,16 +22,16 @@ function App() {
             <p>STORIES FROM THE FINGER LAKES</p>
           </div>
             <arcgis-embedded-map item-id="44193eae185048d5977fb42af74150c8" theme="light" time-zone-label-enabled center="-76.90117079757196,42.75457097351648" scale="1155581.108577" portal-url="https://ritarcgis.maps.arcgis.com"></arcgis-embedded-map>
-          <article className="home-map-card">
+          {/* <article className="home-map-card">
             <div className="home-map-card-label"><span aria-hidden="true">01</span><p className="home-label">LOREM IPSUM<br /><span>Finger Lakes, New York</span></p></div>
             <div className="home-map-card-footer"><span>DOLOR SIT AMET</span></div>
-          </article>
+          </article> */}
           </section>
           <div className="home-overview">
             <section id="about" aria-labelledby="about-heading">
               <p className="home-label">THE PROJECT</p>
               <h2 id="about-heading">About Us</h2>
-              <p>Feild Notes is a student-run collaborative project at the Rochester Institute of Technology dedicated to showcasing stories related to the Finger Lakes and the area around them. The project uses a variety of mediums such as websites, sound, and videos to create a unique, immersive experience.</p>
+              <p><em>Feild Notes</em> is a student-run collaborative project at the Rochester Institute of Technology dedicated to showcasing stories related to the Finger Lakes and the area around them. The project uses a variety of mediums such as websites, sound, and videos to create a unique, immersive experience.</p>
               <a className="home-text-link" href={storiesUrl}>Find a story</a>
             </section>
             <section aria-labelledby="hall-heading">
