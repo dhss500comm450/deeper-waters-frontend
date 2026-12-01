@@ -58,9 +58,9 @@ function SiteHeader(){
                 </a>
             {/* These links jump to the Hall of Fame and thank-you sections. */}
                 <div className="nav-links">
-                    <a href="../../index.html">Map</a>
-                    <a href="../../pages/story-search/story-search.html">Stories</a>
-                    <a href="../../pages/hall-of-fame/hall-of-fame.html">Hall of Fame</a>
+                    <a href="/index.html">Map</a>
+                    <a href="/pages/story-search/story-search.html">Stories</a>
+                    <a href="/pages/hall-of-fame/hall-of-fame.html">Hall of Fame</a>
                     <form onSubmit={handleSearchSubmit} id="searchForm">
                         <input 
                             type="text" 

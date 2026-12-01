@@ -18,7 +18,7 @@ function App() {
           <section className="arcgis-map" id="explore" aria-labelledby="map-heading">
           <div className="home-map-title">
             <p className="home-label">EXPLORE THE REGION</p>
-            <h1 id="map-heading">Feild<br />Notes</h1>
+            <h1 id="map-heading">Field<br />Notes</h1>
             <p>STORIES FROM THE FINGER LAKES</p>
           </div>
             <arcgis-embedded-map item-id="44193eae185048d5977fb42af74150c8" theme="light" time-zone-label-enabled center="-76.90117079757196,42.75457097351648" scale="1155581.108577" portal-url="https://ritarcgis.maps.arcgis.com"></arcgis-embedded-map>
