@@ -68,12 +68,12 @@ function registerStory(title, author, hook, breif, pageRef,
 }
 // formatedName = getCleanedStoryName(title)
 //../stories/${formatedName}/${formatedName}
-function getCleanedStoryName(str) {
-  return str
-    .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, '') // Remove non-alphanumeric characters (keeps spaces)
-    .trim()                       // Remove leading and trailing spaces
-    .replace(/\s+/g, '-');        // Replace spaces (including multiple consecutive ones) with '-'
-}
+// function getCleanedStoryName(str) {
+//   return str
+//     .toLowerCase()
+//     .replace(/[^a-z0-9\s]/g, '') // Remove non-alphanumeric characters (keeps spaces)
+//     .trim()                       // Remove leading and trailing spaces
+//     .replace(/\s+/g, '-');        // Replace spaces (including multiple consecutive ones) with '-'
+// }
 
 export default storyList;
