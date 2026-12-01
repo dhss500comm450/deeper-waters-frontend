@@ -3805,8 +3805,8 @@ var APP_DATA = {
         {
           "yaw": 0.057664866758774025,
           "pitch": 0.9965331480057031,
-          "title": "MH-140 - Coming Soon",
-          "text": "Coming Soon"
+          "title": "MH-140 - Susan B. Anthony",
+          "text": "Susan B. Anthony (1820–1906) was an American social reformer, abolitionist, and leading figure in the women's suffrage movement. In 1872, she was arrested for voting in Rochester, New York. Her lifelong advocacy helped pave the way for the 19th Amendment, ratified in 1920, which prohibited denying voting rights on the basis of sex. She is buried at Mount Hope Cemetery, where visitors traditionally leave 'I Voted' stickers on her gravestone."
         },
         {
           "yaw": 1.1236110685170768,
@@ -4156,7 +4156,7 @@ var APP_DATA = {
           "yaw": 1.7534871898138151,
           "pitch": 0.6606510728127031,
           "rotation": 0,
-          "target": "70-72"
+          "target": "69-71"
         },
         {
           "yaw": -1.1870179569087806,
