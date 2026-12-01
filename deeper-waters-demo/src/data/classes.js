@@ -4,7 +4,7 @@ export const classes = [
     year: "Fall 2026",
     title: "Founding Class",
     description:
-      "The students who began Deeper Waters and established the foundation for future classes.",
+      "The students who began Field Notes: Stories from the Finger Lakes and established the foundation for future classes.",
 
     members: [
       "Sarah Beiter",
