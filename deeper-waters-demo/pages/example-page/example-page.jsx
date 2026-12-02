@@ -13,7 +13,7 @@ function App() {
     <>
       <SiteHeader />
       <main className="container">
-        <h1 id="title">Deeper Waters</h1>
+        <h1 id="title">Field Notes: Stories from the Finger Lakes</h1>
         {/*where the main content of the page should go*/}
         <p>Example page yo!</p>
       </main>

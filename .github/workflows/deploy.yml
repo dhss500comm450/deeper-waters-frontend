@@ -1,0 +1,51 @@
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hostinger-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: deeper-waters-demo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: deeper-waters-demo/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - name: Upload production build over SFTP
+        env:
+          HOST: ${{ vars.HOSTINGER_HOST }}
+          PORT: ${{ vars.HOSTINGER_PORT || '65002' }}
+          USERNAME: ${{ vars.HOSTINGER_USER }}
+          WEB_ROOT: ${{ vars.HOSTINGER_WEB_ROOT }}
+          PRIVATE_KEY: ${{ secrets.HOSTINGER_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.HOSTINGER_KNOWN_HOSTS }}
+        run: |
+          : "${HOST:?Set HOSTINGER_HOST}" "${USERNAME:?Set HOSTINGER_USER}"
+          [[ "$WEB_ROOT" =~ ^/[a-zA-Z0-9._/-]+/public_html$ ]] || { echo "Set HOSTINGER_WEB_ROOT to the absolute public_html path"; exit 1; }
+          umask 077
+          printf '%s\n' "${PRIVATE_KEY:?Set HOSTINGER_PRIVATE_KEY}" > "$RUNNER_TEMP/deploy_key"
+          printf '%s\n' "${KNOWN_HOSTS:?Set HOSTINGER_KNOWN_HOSTS}" > "$RUNNER_TEMP/known_hosts"
+          cd dist
+          sftp -b - -P "$PORT" -i "$RUNNER_TEMP/deploy_key" \
+            -o "UserKnownHostsFile=$RUNNER_TEMP/known_hosts" -o StrictHostKeyChecking=yes \
+            "$USERNAME@$HOST" <<EOF
+          cd "$WEB_ROOT"
+          put -r .
+          EOF
