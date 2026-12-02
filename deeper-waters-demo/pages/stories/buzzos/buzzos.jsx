@@ -15,7 +15,7 @@ createRoot(document.getElementById('root')).render(
     <div>
       <header className="hero">
         <SiteHeader />
-        <img src="https://picsum.photos/2000/400" className="bannerImg"></img>
+        <img src="img/banner.jpg" className="bannerImg"></img>
       </header>
       <main>
         <div id="titleBarDiv" className="centered">
