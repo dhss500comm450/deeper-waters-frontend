@@ -29,8 +29,6 @@ const slides = [
     { src: "img/fromm-Buzzos-29.jpg", alt: "Slide 3" },
     { src: "img/fromm-Buzzos-30.jpg", alt: "Slide 4" },
     { src: "img/fromm-Buzzos-31.jpg", alt: "Slide 1" },
-    { src: "img/fromm-Buzzos-32.jpg", alt: "Slide 1" },
-    { src: "img/fromm-Buzzos-33.jpg", alt: "Slide 2" },
     { src: "img/fromm-Buzzos-35.jpg", alt: "Slide 4" },
     { src: "img/fromm-Buzzos-36.jpg", alt: "Slide 1" }
 ]
