@@ -64,6 +64,115 @@ createRoot(document.getElementById('root')).render(
         Mount Hope Stories
       </h1>
 
+      {/* Cemetery Introduction */}
+      <section
+        style={{
+          maxWidth: '1000px',
+          margin: '0 auto',
+          padding: '10px 24px 30px',
+          color: 'var(--primary-dark)',
+          textAlign: 'center'
+        }}
+      >
+        <h2 style={{
+          color: 'var(--primary-dark)',
+          marginBottom: '16px'
+        }}>
+          A Cemetery Unlike Any Other
+        </h2>
+
+        <p style={{
+          lineHeight: '1.7',
+          marginBottom: '16px'
+        }}>
+          Founded in 1838, Mount Hope Cemetery is recognized
+          as the first municipal Victorian cemetery in the
+          United States. Inspired by Mount Auburn Cemetery
+          in Massachusetts, Mount Hope was designed as a
+          park-like landscape where nature, history, and
+          remembrance come together.
+        </p>
+
+        <p style={{
+          lineHeight: '1.7',
+          marginBottom: '30px'
+        }}>
+          With its glacially carved hills, winding pathways,
+          historic monuments, and more than 350,000
+          individuals laid to rest, the cemetery preserves
+          generations of Rochester's history, including the
+          lives of Susan B. Anthony and Frederick Douglass.
+        </p>
+
+        {/* Tour Introduction */}
+        <h2 style={{
+          color: 'var(--primary-dark)',
+          marginBottom: '16px'
+        }}>
+          Explore Mount Hope
+        </h2>
+
+        <p style={{
+          marginBottom: '20px',
+          lineHeight: '1.7'
+        }}>
+          Step inside Mount Hope Cemetery through our
+          interactive 360° virtual tour. Follow the winding
+          pathways, discover historic monuments, and uncover
+          the stories of the individuals who helped shape
+          our history.
+        </p>
+
+        {/* Virtual Tour Instructions */}
+        <div
+          style={{
+            backgroundColor: 'var(--primary-dark)',
+            color: 'var(--primary-light)',
+            padding: '20px 24px',
+            borderRadius: '8px',
+            lineHeight: '1.8',
+            textAlign: 'left',
+            border: '1px solid var(--secondary-light)'
+          }}
+        >
+          <h2 style={{
+            color: 'var(--primary-light)',
+            marginBottom: '12px',
+            textAlign: 'center'
+          }}>
+            How to Explore
+          </h2>
+
+          <p>
+            <strong>Look around:</strong> Click and drag or
+            swipe to explore your surroundings.
+          </p>
+
+          <p>
+            <strong>Navigate:</strong> Select the arrows
+            to move throughout the cemetery.
+          </p>
+
+          <p>
+            <strong>Discover stories:</strong> Select the
+            flower markers to learn about the individuals
+            buried there.
+          </p>
+
+          <p>
+            <strong>Story Nearby:</strong> Watch for
+            notifications indicating that a story is
+            waiting to be discovered.
+          </p>
+
+          <p>
+            <strong>Fullscreen:</strong> Select the
+            fullscreen button for a more immersive
+            experience.
+          </p>
+        </div>
+      </section>
+
       {/* Virtual Cemetery Tour */}
       <iframe
         src={`${import.meta.env.BASE_URL}mount-hope-tour/index.html`}
