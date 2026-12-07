@@ -16,7 +16,7 @@ registerStory(
     "Hook",
     "Breif",
     "/pages/stories/buzzos/buzzos.html",
-    // "Cover Image with 16:9 Dimensions - has defualt",
+    "/src/data/thumbnails/Fromm-Buzzos-31.jpg"
     // "Banner Image with 5:1 Dimensions - has defualt",
     // "Alt Text - has defualt"
 )
@@ -58,6 +58,7 @@ function registerStory(title, author, hook, breif, pageRef,
     image,
     featuredImage,
     altText,
+    
   })
 }
 // formatedName = getCleanedStoryName(title)
