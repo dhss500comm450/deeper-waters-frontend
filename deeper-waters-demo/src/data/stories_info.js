@@ -6,8 +6,8 @@ registerStory(
     "Hook",
     "Many years ago, a young lad by the name of ‘Red’ McCarthy was walking alongside the Erie Canal when he happened upon a tadpole swimming in the water. Curious, Red scooped up the tadpole, gave him the name Joshua, and carried him back to his home in Rome. Under Red’s care Joshua grew into a healthy bull frog, but one night he decided to return to the wetlands where he belonged.",
     "/pages/stories/joshua-emperor-frog/joshua-emperor-frog.html",
-    // "Cover Image with 16:9 Dimensions - has defualt",
-    // "Banner Image with 5:1 Dimensions - has defualt",
+    "/src/data/thumbnails/IMG_3090.JPG",
+    "/src/data/thumbnails/IMG_3090.JPG" // "Banner Image with 5:1 Dimensions - has defualt",
     // "Alt Text - has defualt"
 )
 registerStory(

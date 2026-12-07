@@ -6,7 +6,8 @@ main{
 
 .centered{
     max-width:80vw;
-    margin:0 auto;
+    margin: auto;
+    min-height:fit-content;
 }
 
 #titleBarDiv{
@@ -14,6 +15,9 @@ main{
     justify-content:space-between;
     flex-direction: row;
     align-items:center;
+
+    max-width:80vw;
+    margin:auto;
 }
 
 #archiveButton{
@@ -57,4 +61,32 @@ main{
 .sideBySide{
     display:flex;
     gap:10px;
+    flex-direction:row;
+}
+@media (width < 800px) {
+    .sideBySide{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+.pageSection{
+    padding:10px 0px;
+}
+
+#part1{
+    background-color:#88342C;
+    color:white;
+}
+
+#part2{
+    background-color:aqua;
+}
+
+#frogImage{
+    width:500px;
+}
+
+.caption{
+    
 }
