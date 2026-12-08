@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
-import {paragraphs, imagesAndCaptions} from './textData.js'
+import {paragraphs, imagesAndCaptions} from './textData.jsx'
 
 import '/styles/globals.css'
 import './styles.css'
@@ -38,7 +38,7 @@ createRoot(document.getElementById('root')).render(
       </header>
       <main>
         <div id="titleBarDiv">
-          <h1>The Empeyville Frog</h1>
+          <h1>The Legend of the Empeyville Frog</h1>
         </div>
         <section id="part1" className="pageSection">
           <div className="centered">
@@ -49,9 +49,12 @@ createRoot(document.getElementById('root')).render(
             <p>{paragraphs.p2}</p> <br></br>
             <div className="sideBySide">
               <ImageWithCaption imageNumber={1} imageID = "frogImage"/>
-              <p>{paragraphs.p3}</p>
+              <div>
+                <p>{paragraphs.p3}</p>
+                <br></br>
+                <p>{paragraphs.p4}</p>
+              </div>
             </div>
-            <p>{paragraphs.p4}</p>
             <br></br>
             <p>{paragraphs.p5}</p>
           </div>
@@ -59,7 +62,7 @@ createRoot(document.getElementById('root')).render(
         <section id="part2" className="pageSection">
           <div className='centered'>
             <div className="sideBySide">
-              <h1>The Legend of the Frog</h1>
+              <h1>The Truth Behind The Legend</h1>
             </div>
             <p>{paragraphs.p6}</p>
             <div className="sideBySide">
