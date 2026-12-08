@@ -1,27 +1,47 @@
-import { stories_contributors } from "../data/stories_contributors.js";
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
 
-function ClassList(story) {
+import { stories_contributors, contributor_info } from "../data/stories_contributors.js";
 
-    let contributors = stories_contributors.buzzos
+import "../../styles/globals.css"
+import "../../styles/StoryAttribution.css"
+
+function Attribution({story}) {
+
+    let contributors = stories_contributors[story]
 
     return (
         <div className="story-attribution">
-        {contributors.map((contributor) => (
-            Contributor()
-        ))}
+            {contributors.map((contributor) => (
+                <div key={contributor.name}> 
+                    <Contributor 
+                        name={contributor.name} 
+                        role={contributor.role} 
+                    />
+                </div>
+            ))}
         </div>
     );
 }
 
-function Contributor(name, role) {
+function Contributor({name, role}) {
 
-    let profile = 
+    console.log(name);
+    let profile = contributor_info[name];
+    console.log(profile);
 
     return(
-        <div className="">
-
+        <div className="vertical">
+            <p className="contributorName">{name}</p>
+            <p className="contributorRole">{role}</p>
+            <img src={profile.headshot}></img>
+            {profile.links.map((link) => (
+                <div key={link}>
+                    <a href={link}>{link}</a>
+                </div>
+            ))}
         </div>
     );
 }
 
-export default ClassList;
+export default Attribution;

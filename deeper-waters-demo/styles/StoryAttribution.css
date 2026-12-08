@@ -1,0 +1,26 @@
+.story-attribution{
+    width:100%;
+    display:flex;
+    justify-content:space-evenly;
+    padding: 50px;
+}
+
+.vertical{
+    display:flex;
+    flex-direction:column;
+    align-items: safe center;
+    max-width: 240px;
+}
+
+.contributorName{
+    font-family: var(--header-font);
+    font-size:30px;
+    padding: 5px;
+    text-align:center;
+}
+
+.contributorRole{
+    overflow-wrap: normal;
+    text-align:center;
+}
+
