@@ -19,6 +19,7 @@ input[type="text"]{
 /* Styles the website name in the navigation and footer. */
 .brand, .footer-brand {
   color: var(--primary-light);
+  font: 18px/145% var(--header-font);
   font-size:25px;
   font-weight:bold;
   text-decoration: none;
@@ -33,12 +34,14 @@ input[type="text"]{
   display: flex;
   align-items: center;
   gap: 32px;
+  font: 20px/145% var(--header-font);
 }
 
 /* Styles the navigation links. */
 .nav-links a {
   color: var(--primary-light);
-  font-size: 20px;
+  
+  font-size: 18px;
   transition: color 0.2s ease;
 }
 

@@ -1,0 +1,92 @@
+main{
+    max-width:none;
+    width:100%;
+    margin:0;
+}
+
+.centered{
+    max-width:80vw;
+    margin: auto;
+    min-height:fit-content;
+}
+
+#titleBarDiv{
+    display: flex;
+    justify-content:space-between;
+    flex-direction: row;
+    align-items:center;
+
+    max-width:80vw;
+    margin:auto;
+}
+
+#archiveButton{
+    max-height: fit-content;
+}
+
+.bannerImg{
+    /* max-height:400px; */
+}
+
+.backgroundImage{
+  /* 1. Set the image */
+  background-image: url("img/fromm-Buzzos-2.jpg");
+
+  /* 2. Lock the image in place so it does not scroll */
+  background-attachment: fixed;
+
+  /* 3. Center the image and prevent tiling */
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* 4. Scale the image to cover the entire screen */
+  background-size:cover;
+
+  height: 100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  width:100%;
+}
+
+.inImageText{
+
+    width:50%;
+    margin: 25px 50px;
+    padding: 25px;
+    background-color: var(--primary-dark);
+    color: var(--primary-light)
+}
+
+.sideBySide{
+    display:flex;
+    gap:10px;
+    flex-direction:row;
+}
+@media (width < 800px) {
+    .sideBySide{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+.pageSection{
+    padding:10px 0px;
+}
+
+#part1{
+    background-color:#B83932;
+    color:white;
+}
+
+#part2{
+    background-color: #32B1B8;
+}
+
+#frogImage{
+    width:500px;
+}
+
+.caption{
+    
+}
