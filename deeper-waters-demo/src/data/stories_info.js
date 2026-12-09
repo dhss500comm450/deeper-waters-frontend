@@ -11,10 +11,10 @@ registerStory(
     // "Alt Text - has defualt"
 )
 registerStory(
-    "Buzzos Music Store",
+    "Buzzo's Music Store",
     "Author",
     "Hook",
-    "Breif",
+    "Local legend Al “Buzzo” Bruno runs Buzzo’s Music Store in Genesee, NY. The store has been operating since 1970 and is known for selling discounted instruments along with a large selection of vinyl records, CDs, and cassettes.",
     "/pages/stories/buzzos/buzzos.html",
     "/src/data/thumbnails/Fromm-Buzzos-31.jpg"
     // "Banner Image with 5:1 Dimensions - has defualt",
