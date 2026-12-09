@@ -26,9 +26,7 @@ function Attribution({story}) {
 
 function Contributor({name, role}) {
 
-    console.log(name);
     let profile = contributor_info[name];
-    console.log(profile);
 
     return(
         <div className="vertical">

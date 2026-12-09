@@ -11,15 +11,18 @@ import SiteFooter from "../../../src/components/Footer.jsx";
 import Attribution from '/src/components/StoryAttribution.jsx';
 
 
-function ImageWithCaption({imageNumber, imageClassList = "", imageID = ""}) {
+function ImageWithCaption({imageNumber, classList = "", id = "", imageClassList = "", imageID = ""}) {
   const item = imagesAndCaptions[imageNumber];
+
+  classList += " imgAndCaption";
+  imageClassList += " captionedImage";
 
   if (!item) {
     return null;
   }
 
   return (
-    <div className="imgAndCaption">
+    <div className={classList} id={id}>
       <img
         src={item.image}
         alt={item.alt || item.caption || ""}
@@ -44,19 +47,13 @@ createRoot(document.getElementById('root')).render(
         </div>
         <section id="part1" className="pageSection">
           <div className="centered">
-            <div className="sideBySide">
-              <p>{paragraphs.p1}</p>
-              <ImageWithCaption imageNumber={1} imageID = "frogImage"/>
-            </div>
+            <p>{paragraphs.p1}</p>
+            <ImageWithCaption imageNumber={1} classList={['floatRight']} id = "frogImage"/>
             <p>{paragraphs.p2}</p> <br></br>
-            <div className="sideBySide">
-              <ImageWithCaption imageNumber={1} imageID = "frogImage"/>
-              <div>
-                <p>{paragraphs.p3}</p>
-                <br></br>
-                <p>{paragraphs.p4}</p>
-              </div>
-            </div>
+            <ImageWithCaption imageNumber={1} classList={['floatLeft']} id = "frogImage"/>
+            <p>{paragraphs.p3}</p>
+            <br></br>
+            <p>{paragraphs.p4}</p>
             <br></br>
             <p>{paragraphs.p5}</p>
           </div>
@@ -67,27 +64,19 @@ createRoot(document.getElementById('root')).render(
               <h1>The Truth Behind The Legend</h1>
             </div>
             <p>{paragraphs.p6}</p>
-            <div className="sideBySide">
-              <ImageWithCaption imageNumber={1} imageID = "frogImage"/>
-              <p>{paragraphs.p7}</p>
-            </div>
+            <ImageWithCaption imageNumber={1} classList={['floatLeft']} id = "frogImage"/>
+            <p>{paragraphs.p7}</p>
             <p>{paragraphs.p8}</p>
-            <div className="sideBySide">
-              <div>
-                <br></br>
-                <p>{paragraphs.p9}</p>
-                <br></br>
-                <p>{paragraphs.p10}</p>
-                <br></br>
-                <p>{paragraphs.p11}</p>
-              </div>
-              <ImageWithCaption imageNumber={2} imageID = "frogImage"/>
-            </div>
-
+            <br></br>
+            <p>{paragraphs.p9}</p>
+            <br></br>
+            <ImageWithCaption imageNumber={2} classList={['floatRight']} id = "frogImage"/>
+            <p>{paragraphs.p10}</p>
+            <br></br>
+            <p>{paragraphs.p11}</p>
             <br></br>
             <p>{paragraphs.p12}</p>
             <br></br>
-
           </div>
         </section>
       </main>
