@@ -8,6 +8,8 @@ import './styles.css'
 
 import SiteHeader from "../../../src/components/Header.jsx";
 import SiteFooter from "../../../src/components/Footer.jsx";
+import Attribution from '/src/components/StoryAttribution.jsx';
+
 
 function ImageWithCaption({imageNumber, imageClassList = "", imageID = ""}) {
   const item = imagesAndCaptions[imageNumber];
@@ -88,8 +90,8 @@ createRoot(document.getElementById('root')).render(
 
           </div>
         </section>
-
       </main>
+      <Attribution story="bigFrog" />
       <SiteFooter />
     </div>
   </StrictMode>,

@@ -127,7 +127,7 @@ const contributor_info = {
     },
     "Emily Hunstein":
     {
-        headshot: '/src/data/contributor_info/emilyHunnstein.jpg',
+        headshot: '/src/data/contributor_info/emilyHunstein.jpg',
         links: [],
     },
     "Zach Lindquist":
@@ -141,6 +141,11 @@ const contributor_info = {
         links: [],
     },
     "Joshua Mitchell": 
+    {
+        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        links: [],
+    },
+    "Elliot Moyer":
     {
         headshot: '/src/data/contributor_info/placeholder headshot.jpg',
         links: [],
