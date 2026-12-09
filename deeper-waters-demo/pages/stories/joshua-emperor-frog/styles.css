@@ -28,48 +28,6 @@ main{
     /* max-height:400px; */
 }
 
-.backgroundImage{
-  /* 1. Set the image */
-  background-image: url("img/fromm-Buzzos-2.jpg");
-
-  /* 2. Lock the image in place so it does not scroll */
-  background-attachment: fixed;
-
-  /* 3. Center the image and prevent tiling */
-  background-position: center;
-  background-repeat: no-repeat;
-
-  /* 4. Scale the image to cover the entire screen */
-  background-size:cover;
-
-  height: 100vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  width:100%;
-}
-
-.inImageText{
-
-    width:50%;
-    margin: 25px 50px;
-    padding: 25px;
-    background-color: var(--primary-dark);
-    color: var(--primary-light)
-}
-
-.sideBySide{
-    display:flex;
-    gap:10px;
-    flex-direction:row;
-}
-@media (width < 800px) {
-    .sideBySide{
-        flex-direction:column;
-        align-items:center;
-    }
-}
-
 .pageSection{
     padding:10px 0px;
 }
@@ -84,9 +42,23 @@ main{
 }
 
 #frogImage{
-    width:500px;
+    max-width:500px;
 }
 
 .caption{
     
+}
+
+.floatRight{
+    float:right;
+    padding: 1lh 0 1lh 1lh;
+}
+
+.floatLeft{
+    float:left;
+    padding: 1lh 1lh 1lh 0;
+}
+
+.captionedImage{
+    max-width:100%;
 }
