@@ -10,16 +10,73 @@ const stories_contributors = {
         },
         {
             name: "Kyle Benjamin",
-            role: "Webpage Design & Development"
+            role: "Webpage Design & Dev"
         }
     ],
-    "deafKitchen":[],
-    "deland":[],
-    "bigFrog":[],
-    "giants":[],
-    "glennCurtis":[],
-    "mtHope":[],
-    "perryGround":[],
+    "deafKitchen":[
+        {
+            name: "Krystyna Miller", 
+            role: "Author"
+        },
+        {
+            name: "Sarah Beiter",
+            role: "Webpage Design & Dev"
+        }
+    ],
+    "bigFrog":[
+        {
+            name: "Riley Consavage", 
+            role: "Author"
+        },
+        {
+            name: "Elliot Moyer",
+            role: "Illustrator"
+        },
+        {
+            name: "Haley Fromm", 
+            role: "Editor"
+        },
+        {
+            name: "Emily Hunstein",
+            role: "Web Designer"
+        },
+        {
+            name: "Kyle Benjamin",
+            role: "Web Developer"
+        }
+    ],
+    "giants":[
+        {
+            name: "Zach Lindquist", 
+            role: "Author"
+        },
+        {
+            name: "Kayla Gullage",
+            role: "Editor"
+        },
+        {
+            name: "Noah Gallo",
+            role: "Webpage Design & Dev"
+        }
+    ],
+    "mtHope":[
+        {
+            name: "Jonathan Ragan", 
+            role: "Author"
+        },
+        {
+            name: "Ashton Griffiths",
+            role: "Author"
+        },
+        {
+            name: "Guilherme Honorato",
+            role: "Author"
+        },
+        {
+            name: "Tyler Gardner",
+            role: "Web Design & Dev"
+        }
+    ],
 }
 
 const contributor_info = {
@@ -30,7 +87,7 @@ const contributor_info = {
     },
     "Kyle Benjamin":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: '/src/data/contributor_info/kyleBenjamin.jpg',
         links: [],
     },
     "Riley Consavage":
@@ -70,7 +127,7 @@ const contributor_info = {
     },
     "Emily Hunstein":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: '/src/data/contributor_info/emilyHunnstein.jpg',
         links: [],
     },
     "Zach Lindquist":
@@ -100,7 +157,7 @@ const contributor_info = {
     },
     "Suroor Radi": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: '/src/data/contributor_info/suroorRadi.jpg',
         links: [],
     },
     "Jonathan Ragan":

@@ -34,7 +34,7 @@ function Contributor({name, role}) {
         <div className="vertical">
             <p className="contributorName">{name}</p>
             <p className="contributorRole">{role}</p>
-            <img src={profile.headshot}></img>
+            <img src={profile.headshot} className="headshot"></img>
             {profile.links.map((link) => (
                 <div key={link}>
                     <a href={link}>{link}</a>
