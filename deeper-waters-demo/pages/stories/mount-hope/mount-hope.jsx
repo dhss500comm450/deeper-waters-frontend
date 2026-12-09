@@ -6,6 +6,7 @@ import '../../../styles/globals.css'
 
 import SiteHeader from "../../../src/components/Header.jsx";
 import SiteFooter from "../../../src/components/Footer.jsx";
+import Attribution from '/src/components/StoryAttribution.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -186,7 +187,7 @@ createRoot(document.getElementById('root')).render(
         allowFullScreen
       />
 
-      {/* Project Credits */}
+      {/* Project Credits
       <section
         style={{
           backgroundColor: 'var(--primary-light)',
@@ -223,10 +224,10 @@ createRoot(document.getElementById('root')).render(
           </div>
 
         </div>
-      </section>
+      </section> */}
 
+      <Attribution story="mtHope" />
       <SiteFooter />
-
     </div>
   </StrictMode>,
 )

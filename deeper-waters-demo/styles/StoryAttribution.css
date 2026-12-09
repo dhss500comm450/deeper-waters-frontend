@@ -15,7 +15,8 @@
 
 .contributorName{
     font-family: var(--header-font);
-    font-size:30px;
+    font-size:23px;
+    font-weight: bold;
     padding: 5px;
     text-align:center;
 }
