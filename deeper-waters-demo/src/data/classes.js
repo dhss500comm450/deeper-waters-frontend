@@ -13,6 +13,7 @@ export const classes = [
       "Noah Gallo",
       "Tyler Gardner",
       "Ashton Griffiths",
+      "Kayla Gullage",
       "Guilherme Honorato",
       "Emily Hunstein",
       "Zach Lindquist",
