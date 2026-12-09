@@ -9,6 +9,7 @@ import './styles.css'
 import SiteHeader from "../../../src/components/Header.jsx";
 import SiteFooter from "../../../src/components/Footer.jsx";
 import ImageCarousel from '/src/components/Carousel.jsx';
+import Attribution from '/src/components/StoryAttribution.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -30,6 +31,7 @@ createRoot(document.getElementById('root')).render(
           </div> */}
         </div>
       </main>
+      <Attribution story="buzzos" />
       <SiteFooter />
     </div>
   </StrictMode>,
