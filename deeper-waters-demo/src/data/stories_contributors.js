@@ -1,3 +1,8 @@
+import placeholderHeadshot from "./contributor_info/placeholder headshot.jpg";
+import kyleBenjaminHeadshot from "./contributor_info/kyleBenjamin.jpg";
+import emilyHunsteinHeadshot from "./contributor_info/emilyHunstein.jpg";
+import suroorRadiHeadshot from "./contributor_info/suroorRadi.jpg";
+
 const stories_contributors = {
     "buzzos":[
         {
@@ -78,117 +83,117 @@ const stories_contributors = {
 const contributor_info = {
     "Sarah Beiter": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Kyle Benjamin":
     {
-        headshot: '/src/data/contributor_info/kyleBenjamin.jpg',
+        headshot: kyleBenjaminHeadshot,
         links: [],
     },
     "Riley Consavage":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Haley Fromm": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },    
     "Noah Gallo": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Tyler Gardner":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Ashton Griffiths":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Kayla Gullage":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Guilherme Honorato": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Emily Hunstein":
     {
-        headshot: '/src/data/contributor_info/emilyHunstein.jpg',
+        headshot: emilyHunsteinHeadshot,
         links: [],
     },
     "Zach Lindquist":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Krystyna Miller":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Joshua Mitchell": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Elliot Moyer":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Rain O'Donnel":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Cedric Pierre-Louis":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Suroor Radi": 
     {
-        headshot: '/src/data/contributor_info/suroorRadi.jpg',
+        headshot: suroorRadiHeadshot,
         links: [],
     },
     "Jonathan Ragan":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Orchard Rosenstein":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Gabriel Thompson": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Jack Tombs":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Caleb Walsh":
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
     "Robert Welton": 
     {
-        headshot: '/src/data/contributor_info/placeholder headshot.jpg',
+        headshot: placeholderHeadshot,
         links: [],
     },
 }

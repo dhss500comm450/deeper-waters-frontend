@@ -1,3 +1,6 @@
+import joshuaFrogPainting from "./img/IMG_3090.jpg"
+import tractorFloat from "./img/cropped for site.png"
+
 let paragraphs = {
     p1:
         ` One lazy summer’s day, long before our time, a young lad by the name of ‘Red’ McCarthy was meandering alongside the Erie Canal. A large tadpole swimming in the water caught Red’s attention and curious, he scooped up the creature. Cradled in his small hands, Red gave his new friend the name Joshua. Every day Red would watch over Joshua in his makeshift aquarium and feed him all the plants and bugs he could find. Within a week he grew a strong pair of hind legs; within a few days he grew two more front legs, and over one night he lost his tail. Under Red’s care, he had grown into a healthy bullfrog. Joshua appreciated Red, but he knew he was not meant to be a housepet. One night without any goodbyes, Joshua disappeared to live in the wetlands where he belonged. `,
@@ -28,12 +31,12 @@ let paragraphs = {
 
 let imagesAndCaptions = {
     1:{
-        image: "./img/IMG_3090.jpg",
+        image: joshuaFrogPainting,
         alt: "",
         caption: "Placeholder Caption",
     },
     2:{
-        image: "./img/cropped for site.png",
+        image: tractorFloat,
         alt: "",
         caption: 
             `In 1973, Empeyville’s neighboring town, Annsville, celebrated its sesquicentennial (150) anniversary with a parade float competition. The winner was a tractor float of Joshua trailing several giant tadpoles, which was created and driven by the Narrolis family`,
