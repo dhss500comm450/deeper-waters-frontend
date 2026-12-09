@@ -61,16 +61,12 @@ const stories_contributors = {
     ],
     "mtHope":[
         {
-            name: "Jonathan Ragan", 
-            role: "Author"
-        },
-        {
-            name: "Ashton Griffiths",
-            role: "Author"
-        },
-        {
             name: "Guilherme Honorato",
-            role: "Author"
+            role: "Photographer"
+        },
+        {
+            name: "Jonathan Ragan", 
+            role: "Photographer"
         },
         {
             name: "Tyler Gardner",
