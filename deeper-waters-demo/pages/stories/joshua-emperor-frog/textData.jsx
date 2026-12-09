@@ -1,4 +1,4 @@
-import joshuaFrogPainting from "./img/IMG_3090.jpg"
+import joshuaFrogPainting from "./img/IMG_3090.JPG"
 import tractorFloat from "./img/cropped for site.png"
 
 let paragraphs = {
