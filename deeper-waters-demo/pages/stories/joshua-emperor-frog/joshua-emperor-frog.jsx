@@ -10,7 +10,6 @@ import SiteHeader from "../../../src/components/Header.jsx";
 import SiteFooter from "../../../src/components/Footer.jsx";
 import Attribution from '/src/components/StoryAttribution.jsx';
 
-
 function ImageWithCaption({imageNumber, classList = "", id = "", imageClassList = "", imageID = ""}) {
   const item = imagesAndCaptions[imageNumber];
 
