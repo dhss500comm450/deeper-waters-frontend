@@ -62,3 +62,7 @@ main{
 .captionedImage{
     max-width:100%;
 }
+
+p{
+    text-indent: 2rem;
+}

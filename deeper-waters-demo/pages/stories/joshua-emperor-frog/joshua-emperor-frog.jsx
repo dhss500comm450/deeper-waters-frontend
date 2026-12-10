@@ -48,9 +48,9 @@ createRoot(document.getElementById('root')).render(
           <div className="centered">
             <p>{paragraphs.p1}</p>
             <ImageWithCaption imageNumber={1} classList={['floatRight']} id = "frogImage"/>
-            <p>{paragraphs.p2}</p> <br></br>
-            <ImageWithCaption imageNumber={1} classList={['floatLeft']} id = "frogImage"/>
             <p>{paragraphs.p3}</p>
+            <br></br>
+            <ImageWithCaption imageNumber={1} classList={['floatLeft']} id = "frogImage"/>
             <br></br>
             <p>{paragraphs.p4}</p>
             <br></br>
