@@ -21,6 +21,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # The tour reads its tiles from Drupal, outside the frontend deployment.
+          sparse-checkout: |
+            /*
+            !/deeper-waters-demo/public/mount-hope-tour/tiles/
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
