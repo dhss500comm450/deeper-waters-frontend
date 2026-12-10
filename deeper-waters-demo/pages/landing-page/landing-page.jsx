@@ -21,7 +21,8 @@ function App() {
             <h1 id="map-heading">Field<br />Notes</h1>
             <p>STORIES FROM THE FINGER LAKES</p>
           </div>
-            <arcgis-embedded-map item-id="44193eae185048d5977fb42af74150c8" theme="light" time-zone-label-enabled center="-76.90117079757196,42.75457097351648" scale="1155581.108577" portal-url="https://ritarcgis.maps.arcgis.com"></arcgis-embedded-map>
+            
+            <iframe src="https://ritarcgis.maps.arcgis.com/apps/instant/basic/index.html?appid=20cb2d6d486745b7b2aa1dfca1428692" width="" height="600" frameBorder="0" >iFrames are not supported on this page.</iframe>
           </section>
           <div className="home-overview">
             <section id="about" aria-labelledby="about-heading">

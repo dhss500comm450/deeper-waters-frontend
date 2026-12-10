@@ -17,7 +17,7 @@
   --map-control-space: 80px;
 }
 
-.arcgis-map arcgis-embedded-map {
+.arcgis-map iframe {
   display: block;
   width: 100%;
   height: clamp(620px, 75svh, 850px);
