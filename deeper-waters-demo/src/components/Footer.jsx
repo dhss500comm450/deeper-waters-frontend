@@ -7,7 +7,7 @@ function SiteFooter(){
             {/* FOOTER: Appears at the bottom of the webpage. */}
             <footer className="footer">
                 {/* Clicking the site name returns to the top. */}
-                <a className="footer-brand" href="/index">
+                <a className="footer-brand" href="/pages/landing-page/landing-page.html">
                     Field Notes: Stories from the Finger Lakes
                 </a>
 
