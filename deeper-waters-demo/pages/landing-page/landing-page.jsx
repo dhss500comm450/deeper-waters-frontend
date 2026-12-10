@@ -40,7 +40,7 @@ function App() {
           </div>
           <section className="home-contact" id="contact" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Get in touch</h2>
-            <div className="home-contact-panel"><p>If you have any questions, comments, or concerns, please do not hesitate to contact us at XXX</p>
+            <div className="home-contact-panel"><p>If you have any questions, comments, or concerns, please do not hesitate to contact us at <a href="mailto:info@flxfieldnotes.com">info@flxfieldnotes.com</a></p>
           </div>
           </section>
         </main>
