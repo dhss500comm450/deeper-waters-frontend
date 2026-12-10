@@ -1,7 +1,13 @@
+//Properly Cropped to 4:5
 import placeholderHeadshot from "./contributor_info/placeholder headshot.jpg";
 import kyleBenjaminHeadshot from "./contributor_info/kyleBenjamin.jpg";
 import emilyHunsteinHeadshot from "./contributor_info/emilyHunstein.jpg";
 import suroorRadiHeadshot from "./contributor_info/suroorRadi.jpg";
+
+//not cropped to 4:5
+import johnathanRaganHeadshot from "./contributor_info/johnathanRagan.jpg";
+import guilhermeHonoratoHeadshot from "./contributor_info/guilhermeHonorato.jpeg";
+import tylerGardnerHeadshot from "./contributor_info/tylerGardner.png";
 
 const stories_contributors = {
     "buzzos":[
@@ -108,7 +114,7 @@ const contributor_info = {
     },
     "Tyler Gardner":
     {
-        headshot: placeholderHeadshot,
+        headshot: tylerGardnerHeadshot,
         links: [],
     },
     "Ashton Griffiths":
@@ -123,7 +129,7 @@ const contributor_info = {
     },
     "Guilherme Honorato": 
     {
-        headshot: placeholderHeadshot,
+        headshot: guilhermeHonoratoHeadshot,
         links: [],
     },
     "Emily Hunstein":
@@ -168,7 +174,7 @@ const contributor_info = {
     },
     "Jonathan Ragan":
     {
-        headshot: placeholderHeadshot,
+        headshot: johnathanRaganHeadshot,
         links: [],
     },
     "Orchard Rosenstein":

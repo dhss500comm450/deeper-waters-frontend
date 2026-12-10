@@ -1,3 +1,6 @@
+import frogBanner from "/src/data/thumbnails/IMG_3090.JPG"
+import buzzosBanner from "/src/data/thumbnails/Fromm-Buzzos-31.jpg"
+import mtHopeBanner from "/src/data/thumbnails/CoverMountHope01.jpeg"
 import cardiffPhoto from "../../pages/stories/giant/images/image4.png"
 
 var storyList = [];
@@ -8,8 +11,8 @@ registerStory(
     "Hook",
     "Many years ago, a young lad by the name of ‘Red’ McCarthy was walking alongside the Erie Canal when he happened upon a tadpole swimming in the water. Curious, Red scooped up the tadpole, gave him the name Joshua, and carried him back to his home in Rome. Under Red’s care Joshua grew into a healthy bull frog, but one night he decided to return to the wetlands where he belonged.",
     "/pages/stories/joshua-emperor-frog/joshua-emperor-frog.html",
-    "/src/data/thumbnails/IMG_3090.JPG",
-    "/src/data/thumbnails/IMG_3090.JPG" // "Banner Image with 5:1 Dimensions - has defualt",
+    frogBanner,
+    frogBanner // "Banner Image with 5:1 Dimensions - has defualt",
     // "Alt Text - has defualt"
 )
 registerStory(
@@ -18,7 +21,7 @@ registerStory(
     "Hook",
     "Local legend Al “Buzzo” Bruno runs Buzzo’s Music Store in Genesee, NY. The store has been operating since 1970 and is known for selling discounted instruments along with a large selection of vinyl records, CDs, and cassettes.",
     "/pages/stories/buzzos/buzzos.html",
-    "/src/data/thumbnails/Fromm-Buzzos-31.jpg"
+    buzzosBanner
     // "Banner Image with 5:1 Dimensions - has defualt",
     // "Alt Text - has defualt"
 )
@@ -27,7 +30,8 @@ registerStory(
     "Author",
     "The first municipal victorian cemetery in the United States",
     "Mount Hope Cemetery, founded in 1838, is the first municipal victorian cemetery in the United States, using the cemetery of Mt. Auburn in Boston as a prototype, Mount Hope was designed not as a crowded churchyard, but as a park-like landscape meant to be used by the people of Rochester as a communal space to gather. Two notable figures buried here are Susan B. Anthony who played a pivotal role in women's suffrage, and Frederick Douglass who was the most important leader of the abolitionist movement in the 19th century. The number of people who permanently reside here is more than 350,000.",
-    "/pages/stories/mount-hope/mount-hope.html"
+    "/pages/stories/mount-hope/mount-hope.html",
+    mtHopeBanner
 )
 registerStory(
     "The Cardiff Giant",
