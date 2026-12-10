@@ -8,7 +8,7 @@ function SiteFooter(){
             <footer className="footer">
                 {/* Clicking the site name returns to the top. */}
                 <a className="footer-brand" href="/pages/landing-page/landing-page.html">
-                    DEEPER WATERS
+                    Field Notes: Stories from the Finger Lakes
                 </a>
 
                 <p>

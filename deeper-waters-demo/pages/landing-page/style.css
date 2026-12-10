@@ -34,6 +34,7 @@
   background: var(--bg);
   border-left: 4px solid var(--accent);
   pointer-events: none;
+  opacity: 0.92;
 }
 
 .home-label {
@@ -41,12 +42,16 @@
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: 0.14em;
+  opacity : 1;
 }
 
 .home-map-title h1 {
   line-height: 1.1;
 }
 
+.home-map-title p {
+  opacity : 1;
+}
 .home-map-title > p:last-child {
   color: var(--text);
   font-size: 0.65rem;
@@ -137,7 +142,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 26px;
-  min-height: 280px;
+  min-height: 240px;
   padding: 32px;
   background: var(--secondary-light);
   color: var(--primary-dark);

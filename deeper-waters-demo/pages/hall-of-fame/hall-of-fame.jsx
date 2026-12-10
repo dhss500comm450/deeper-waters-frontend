@@ -29,7 +29,7 @@ createRoot(document.getElementById('root')).render(
 
           <p className="hero-description">
             Celebrating the students, ideas, and contributions
-            that bring Deeper Waters to life, one class at a time.
+            that bring <em>Field Notes</em> to life, one class at a time.
           </p>
 
           {/* This button scrolls down to the Hall of Fame section. */}
@@ -54,7 +54,7 @@ createRoot(document.getElementById('root')).render(
           <h2>Hall of Fame</h2>
 
           <p>
-            Deeper Waters is built by the students who contribute
+            <em>Field Notes</em> is built by the students who contribute
             their time, creativity, and ideas to tell the stories
             around the Finger Lakes. This is a place to recognize each
             class and preserve the work they leave behind.
@@ -86,7 +86,7 @@ createRoot(document.getElementById('root')).render(
 
         {/* THANK-YOU SECTION:
             Recognizes Professor Dooley and his ongoing role in guiding
-            Deeper Waters and the classes that will follow. */}
+            <em>Field Notes</em> and the classes that will follow. */}
         <section className="thank-you" id="gratitude">
           <p className="eyebrow">A LASTING LEGACY</p>
 
@@ -98,7 +98,7 @@ createRoot(document.getElementById('root')).render(
           <h3>To Professor Dooley</h3>
 
           <p>
-            Deeper Waters is more than the work of a single class.
+            <em>Field Notes</em> is more than the work of a single class.
             It is a project that will continue to grow, evolve, and
             tell the stories of the Finger Lakes through generations
             of students.
@@ -106,7 +106,7 @@ createRoot(document.getElementById('root')).render(
 
           <p>
             Thank you for your guidance, encouragement, and dedication throughout our work on this project.
-            Your support has helped us develop our ideas, explore new perspectives, and contribute something meaningful to Deeper Waters.
+            Your support has helped us develop our ideas, explore new perspectives, and contribute something meaningful to <em>Field Notes</em>.
             We appreciate the time and effort you have put into helping our class bring this project to life.
           </p>
 

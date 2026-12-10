@@ -12,7 +12,7 @@ registerStory(
     // "Alt Text - has defualt"
 )
 registerStory(
-    "Buzzos Music Store",
+    "Buzzo's Music Store",
     "Author",
     "Hook",
     "Breif",
@@ -64,6 +64,7 @@ function registerStory(title, author, hook, breif, pageRef,
     image,
     featuredImage,
     altText,
+    
   })
 }
 // formatedName = getCleanedStoryName(title)

@@ -1,0 +1,64 @@
+main{
+    max-width:none;
+    width:100%;
+    margin:0;
+}
+
+.centered{
+    max-width:80vw;
+    margin: auto;
+    min-height:fit-content;
+}
+
+#titleBarDiv{
+    display: flex;
+    justify-content:space-between;
+    flex-direction: row;
+    align-items:center;
+
+    max-width:80vw;
+    margin:auto;
+}
+
+#archiveButton{
+    max-height: fit-content;
+}
+
+.bannerImg{
+    /* max-height:400px; */
+}
+
+.pageSection{
+    padding:10px 0px;
+}
+
+#part1{
+    background-color:#B83932;
+    color:white;
+}
+
+#part2{
+    background-color: #32B1B8;
+}
+
+#frogImage{
+    max-width:500px;
+}
+
+.caption{
+    
+}
+
+.floatRight{
+    float:right;
+    padding: 1lh 0 1lh 1lh;
+}
+
+.floatLeft{
+    float:left;
+    padding: 1lh 1lh 1lh 0;
+}
+
+.captionedImage{
+    max-width:100%;
+}

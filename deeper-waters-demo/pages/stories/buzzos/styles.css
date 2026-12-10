@@ -20,11 +20,13 @@ main{
     max-height: fit-content;
 }
 
-
+.bannerImg{
+    /* max-height:400px; */
+}
 
 .backgroundImage{
   /* 1. Set the image */
-  background-image: url("https://picsum.photos/3000/2000");
+  background-image: url("img/fromm-Buzzos-2.jpg");
 
   /* 2. Lock the image in place so it does not scroll */
   background-attachment: fixed;
