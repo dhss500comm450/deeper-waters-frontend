@@ -5,6 +5,8 @@ import SiteHeader from '../../src/components/Header.jsx'
 
 import "/styles/globals.css";
 import './style.css'
+// import list of all styles here.
+const allCatagoryTags = ["Folk Lore", "Local Famous", "Cryptids", "Music", "Historical", "Oneida", "Geneseo",  "3D", "Interactive"];
 
 /** Checks each for the given story:
  * - if the title contains the search Term
@@ -41,8 +43,8 @@ import storyList from "../../src/data/stories_info.js"
 
 function App() {
   const [searchQuery, setSearchQuery] = useState('')
-  const [filterMenueOpen, toggleFilterMenue] = useState(false)
-  const tagFilters = ["Testing", "Archive"];
+  const [filterMenueOpen, setFilterMenuetagFilters] = useState(false)
+  const [tagFilters, setTagFilter] = useState([]);
   
   const lowerCaseSearchQuery = searchQuery.toLowerCase();
   const filteredStoryList = storyList.filter((story) => isFoundInSearch(story, lowerCaseSearchQuery, tagFilters))
@@ -61,7 +63,7 @@ function App() {
 
         <div className="stories-header">
           <h2>Stories</h2>
-          <Search searchQuery={searchQuery} setSearchQuery={setSearchQuery} filterMenueOpen={filterMenueOpen} toggleFilterMenue={toggleFilterMenue} />
+          <Search searchQuery={searchQuery} setSearchQuery={setSearchQuery} filterMenueOpen={filterMenueOpen} setFilterMenuetagFilters={setFilterMenuetagFilters} tagFilters={tagFilters} setTagFilter={setTagFilter}/>
         </div>
 
         <StoryGrid stories={filteredStoryList} />
@@ -71,35 +73,65 @@ function App() {
   )
 }
 
-function Search({ searchQuery, setSearchQuery, filterMenueOpen, toggleFilterMenue}) {
+function Search({ searchQuery, setSearchQuery, filterMenueOpen, setFilterMenuetagFilters, tagFilters, setTagFilter}) {
   return (
     <div className="search-container">
-      <input
-        type="text"
-        placeholder="Search for a story..."
-        value={searchQuery}
-        onChange={(e) => setSearchQuery(e.target.value)}
-        id="search-input"
-      />
-      <img 
-        src="https://picsum.photos/seed/search/25/25" 
-        alt="search icon"
-        className="search-icon"
-      />
-      <button 
-        class="search-filter"
-        onClick={() => toggleFilterMenue(!filterMenueOpen)}
-      >
-        {(filterMenueOpen && ( // if-else statement using short circuting
-          <p class="filter-active">O</p>
-        )) || (
-          <p class="filter-inactive">F</p>
-        )}
-      </button>
+      <div className="search-main-components">
+        <input
+          type="text"
+          placeholder="Search for a story..."
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+          id="search-input"
+        />
+        <img 
+          src="https://picsum.photos/seed/search/25/25" 
+          alt="search icon"
+          className="search-icon"
+        />
+        <button 
+          class="search-filter-toggle"
+          onClick={() => setFilterMenuetagFilters((priorState) => !priorState)}
+        >
+          {(filterMenueOpen && ( // if-else statement using short circuting
+            <p class="search-filter-active">=</p>
+          )) || (
+            <p class="">=</p>
+          )}
+        </button>
+      </div>
+      {(filterMenueOpen && ( // if statement for when the menue is open
+          <div className="search-filter-menue">
+            {allCatagoryTags.map((tag) => (
+              <TagSelectionButton tag={tag} tagFilters={tagFilters} setTagFilter={setTagFilter}/>
+            ))}
+          </div>
+        ))
+      }
     </div>
   )
 }
 
+function TagSelectionButton({ tag , tagFilters, setTagFilter}) {
+  // modify class if tag selected
+  let buttonClass = "search-filter-inactive";
+  if (tagFilters.includes(tag)) {buttonClass = "search-filter-active"}
+  return <>
+    <button
+      key={tag}
+      className={buttonClass}
+      onClick={() => {
+        setTagFilter((prevFilters) =>
+          prevFilters.includes(tag) 
+            ? prevFilters.filter((item) => item !== tag) // Remove if already active
+            : [...prevFilters, tag] // Add new copy if not active
+        );
+      }}
+    >
+      {tag}
+    </button>
+  </>
+}
 function Featured({ story }) {
   return (
     <section id="featured">
