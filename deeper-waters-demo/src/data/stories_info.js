@@ -1,6 +1,7 @@
 import frogBanner from "/src/data/thumbnails/IMG_3090.JPG"
 import buzzosBanner from "/src/data/thumbnails/Fromm-Buzzos-31.jpg"
 import mtHopeBanner from "/src/data/thumbnails/CoverMountHope01.jpeg"
+import cardiffPhoto from "../../pages/stories/giant/images/image4.png"
 
 var storyList = [];
 
@@ -31,6 +32,16 @@ registerStory(
     "Mount Hope Cemetery, founded in 1838, is the first municipal victorian cemetery in the United States, using the cemetery of Mt. Auburn in Boston as a prototype, Mount Hope was designed not as a crowded churchyard, but as a park-like landscape meant to be used by the people of Rochester as a communal space to gather. Two notable figures buried here are Susan B. Anthony who played a pivotal role in women's suffrage, and Frederick Douglass who was the most important leader of the abolitionist movement in the 19th century. The number of people who permanently reside here is more than 350,000.",
     "/pages/stories/mount-hope/mount-hope.html",
     mtHopeBanner
+)
+registerStory(
+    "The Cardiff Giant",
+    "Zach Lindquist",
+    "How a gypsum quarry turned into an American archeological hoax in New York.",
+    "How a gypsum quarry turned into an American archeological hoax in New York.",
+    "/pages/stories/giant/giant.html",
+    cardiffPhoto,
+    cardiffPhoto,
+    "Photo of Cardiff Giant"
 )
 // example registerStory Function; copy and go through and replace with story info.
 // registerStory(
